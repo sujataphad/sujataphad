@@ -44,7 +44,7 @@
 
 ### 📬 Let's Connect:
 - [LinkedIn](https://www.linkedin.com/in/sujataphad2915)    
-- 📫phadsujata2968@gmil.com
+- 📫phadsujata2968@gmail.com
 
 
 
