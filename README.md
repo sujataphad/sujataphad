@@ -1,46 +1,69 @@
-# Hi there, I'm Sujata👋
+# Hi there, I'm Sujata 👋
 
-🌱 I’m a 3rd-year Artificial Intelligence & Data Science student  
-💻 Future Software Engineer | Self-growth enthusiast | Dev in Progress  
-
----
-
-### 🔧 What I'm Working On:
-- Building full-stack projects with HTML, CSS, JavaScript & Node.js
-- Solving DSA problems on LeetCode
-- Exploring DevOps & backend development
-- Improving my communication, journaling, and content creation skills
+🎓 4th-Year Artificial Intelligence & Data Science Engineering Student
+💻 Aspiring Software Engineer passionate about building scalable web applications and continuously improving my development skills.
 
 ---
 
-### 🧠 Currently Learning:
-- Express.js & MongoDB
-- UI/UX design basics
-- Git, GitHub (collaborations, commits, version control)
-- How to stay consistent & intentional with my routine
+## 🚀 Currently Building
+
+* Full-stack web applications using the MERN stack
+* Real-world projects to strengthen problem-solving and software engineering skills
+* Backend development with Node.js, Express.js, and MongoDB
+* Strengthening Data Structures & Algorithms for technical interviews
 
 ---
 
-### 🎯 2025 Goals:
-- 💼 Land an internship in a tech company
-- 🧩 Complete solid DSA preparation
-- 🚀 Build 2–3 meaningful real-world projects
-- 🌐 Launch my portfolio website
+## 🌱 Currently Learning
 
-
----
-
-### 🛠️ Tech Stack:
-`HTML` `CSS` `JavaScript` `Node.js` `Express.js` `Git & GitHub`
+* TypeScript
+* Docker & CI/CD
+* DevOps fundamentals
+* Writing clean, maintainable code
+* System design fundamentals
 
 ---
 
-### ✨ Fun Facts:
-- I journal every night to reflect and reset 📓  
-- I believe in quiet ambition, deep healing, and becoming my strongest self  
-- I’m building a life where I feel peaceful, independent, and proud 💫
+## 🛠️ Tech Stack
+
+**Languages**
+
+* HTML
+* CSS
+* JavaScript
+
+**Frontend**
+
+* React
+
+**Backend**
+
+* Node.js
+* Express.js
+
+**Database**
+
+* MongoDB
+
+**Tools**
+
+* Git
+* GitHub
+* VS Code
+* Postman
 
 ---
+
+## 🎯 Current Focus
+
+* Securing a Software Engineering Internship
+* Building production-ready full-stack applications
+* Improving problem-solving through DSA
+* Contributing consistently to GitHub
+
+---
+
+
 
 ### 📬 Let's Connect:
 - [LinkedIn](https://www.linkedin.com/in/sujataphad2915)    
