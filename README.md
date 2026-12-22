@@ -3,7 +3,7 @@
 🎓 4th-Year Artificial Intelligence & Data Science Engineering Student
 💻 Aspiring Software Engineer passionate about building scalable web applications and continuously improving my development skills.
 
-View my portfolio: https://my-portfolio-eaomnyze2-sujataphads-projects.vercel.app/
+View my portfolio: (https://my-portfolio-plum-two-42.vercel.app/)
 
 ---
 
