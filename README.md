@@ -1,7 +1,9 @@
-# Hi there, I'm Sujata 👋
+<img width="1896" height="911" alt="image" src="https://github.com/user-attachments/assets/1b4ef243-fd55-4ca4-a89a-df1141727439" /># Hi there, I'm Sujata 👋
 
 🎓 4th-Year Artificial Intelligence & Data Science Engineering Student
 💻 Aspiring Software Engineer passionate about building scalable web applications and continuously improving my development skills.
+
+View my portfolio: https://my-portfolio-eaomnyze2-sujataphads-projects.vercel.app/
 
 ---
 
